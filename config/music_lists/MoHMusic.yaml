@@ -1,0 +1,106 @@
+- category: --Daily Life--
+  songs:
+  - name: "MoH/Regular/Free Time.opus"
+- category: --Regular--
+  songs:
+  - name: "MoH/Regular/Artificial Sunlight.opus"
+  - name: "MoH/Regular/Beautiful Static.opus"
+  - name: "MoH/Regular/Rude Awakening.opus"
+  - name: "dro_dr3_future/Coincidental Bad.opus"
+  - name: "dro_dr3_despair/Melancholy Touch.opus"
+  - name: "dro_dr3_despair/Ultimate School Sentimentalist.opus"
+- category: --Fun--
+  songs:
+  - name: "MoH/Fun/Seashore Respite.opus"
+  - name: "MoH/Fun/Trust in You.opus"
+  - name: "dro_dr3_despair/Seventy-Seven.opus"
+  - name: "dro_dr3_despair/Your Ulterior Motive.opus"
+- category: --Tension--
+  songs:
+  - name: "MoH/Tension/Caged Like an Animal.opus"
+  - name: "MoH/Tension/To Sleep With The Fishes.opus"
+  - name: "MoH/Tension/Warning Signs.opus"
+  - name: "dro_dr3_future/An Unknown Despair.opus"
+  - name: "dro_dr3_future/Face Off.opus"
+  - name: "dro_dr3_future/The Biggest Tragic Event in Human History.opus"
+  - name: "dro_dr3_future/Current Despair.opus"
+  - name: "dro_dr3_future/Walking Despair.opus"
+  - name: "dro_dr3_despair/Invitation to Despair.opus"
+  - name: "dro_dr3_despair/The housekeeper saw!.opus"
+- category: --Tension Danger--
+  songs:
+  - name: "MoH/Tension/Scream of Survival.opus"
+  - name: "dro_dr3_future/Challenge to the Future.opus"
+  - name: "dro_dr3_future/Non Stop Action.opus"
+  - name: "dro_dr3_despair/Super Heavy Action.opus"
+  - name: "dro_dr3_despair/DANGAN BROTHERS.opus"
+  - name: "dro_dr3_despair/Discussion -DEATH PARADE-.opus"
+  - name: "dro_dr3_despair/Grave Situation.opus"
+- category: --Mystery--
+  songs:
+  - name: "dro_dr3_despair/Sisters Plan.opus"
+  - name: "dro_dr3_future/The mystery of where and who.opus"
+  - name: "MoH/Mystery/~ Beautiful 4 Lie - Danganronpa Rebirth.opus"
+  - name: "MoH/Mystery/Anarchy Imitation.opus"
+  - name: "MoH/Mystery/Burning Waltz - Danganronpa Stolen Hope.opus"
+  - name: "MoH/Mystery/Galaxy.opus"
+  - name: "MoH/Mystery/Maverick - Dispatch.opus"
+  - name: "MoH/Mystery/Parasitoid.opus"
+  - name: "MoH/Mystery/Slice of the Southland - Dispatch.opus"
+  - name: "MoH/Mystery/Sunflower Seeds.opus"
+- category: --Despairing--
+  songs:
+  - name: "dro_dr3_despair/Nightmare of Hope's Peak.opus"
+  - name: "MoH/Despairing/Bye Bye.opus"
+  - name: "MoH/Despairing/In Spite of it All.opus"
+  - name: "MoH/Despairing/So Long, Dear Friend.opus"
+  - name: "dro_dr3_future/BAD END.opus"
+  - name: "dro_dr3_future/Beginning of the End.opus"
+  - name: "dro_dr3_future/D World.opus"
+  - name: "dro_dr3_future/Dangan in the Black.opus"
+  - name: "dro_dr3_future/Despair Imitation.opus"
+  - name: "dro_dr3_despair/Goodbye to all of the future.opus"
+- category: --Investigation--
+  songs:
+  - name: "MoH/Investigation/Broadcast Bloodbath.opus"
+- category: --Trial Start--
+  songs:
+  - name: "MoH/Trial/-ALL RISE-.opus"
+  - name: "MoH/Trial/Trial Arrangements.opus"
+  - name: "MoH/Trial/Deduction Arrangements.opus"
+  - name: "dro_dr3_future/Puzzle to the Truth.opus"
+  - name: "dro_dr3_despair/This is Mademoiselle.opus"
+- category: --Trial Discussion--
+  songs:
+  - name: "MoH/Trial/-STANDSTILL-.opus"
+  - name: "MoH/trial/-REASONING-.opus"
+  - name: "MoH/Trial/Climax Reasoning.opus"
+  - name: "dro_dr3_despair/Dangan Break.opus"
+- category: --Trial Intense--
+  songs:
+  - name: "MoH/trial/-SHOWSTOPPER-.opus"
+  - name: "MoH/trial/REWRITTEN.opus"
+  - name: "MoH/Trial/DEDUCTION DANCEFLOOR.opus"
+  - name: "MoH/Trial/ENSNARED.opus"
+  - name: "MoH/Trial/Paint The Truth.opus"
+  - name: "MoH/Trial/Rebuttal Showdown -REWRITTEN-.opus"
+  - name: "dro_dr3_future/Steric Confrontation.opus"
+  - name: "dro_dr3_despair/Discussion -DEATH PARADE-.opus"
+- category: --Trial GM--
+  songs:
+  - name: "MoH/Trial/Hangman's Enroachment.opus"
+  - name: "MoH/Trial/Climax Return.opus"
+  - name: "MoH/Mystery/Guerrilla Tactics (Unearthing).opus"
+  - name: "MoH/Mystery/Guerrilla Tactics (Progress).opus"
+- category: --GM--
+  songs:
+  - name: "dro_dr3_future/Dead One.opus"
+  - name: "dro_dr3_future/Suicide.opus"
+  - name: "dro_dr3_future/DANGANRONPA FUTURE MIX.opus"
+  - name: "dro_dr3_future/DEAD OR LIE (Instrumental).opus"
+  - name: "dro_dr3_despair/Dead or Despair (Instrumental).opus"
+  - name: "dro_dr3_future/DEAD OR LIE.opus"
+  - name: "dro_dr3_despair/Dead or Despair.opus"
+  - name: "dro_dr3_future/Old World Order.opus"
+  - name: "dro_dr3_despair/Tomorrow will be a better day.opus"
+  - name: "MoH/Fun/Monokuma Theater.opus"
