@@ -1,0 +1,838 @@
+- area: RP Hub
+  background: /dr3/hub
+  default_description: ''
+  rp_getareas_allowed: true
+  locking_allowed: true
+  lobby_area: true
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Shed
+  background: /dr3/shed
+  reachable_areas: RP Hub, South Dock
+  scream_range: South Dock
+  default_description: The interior of the shed is cluttered and full of random junk.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: South Dock
+  background: /dr3/dock
+  reachable_areas: RP Hub, Shed, Pool, Waiting Room
+  scream_range: Shed, Pool, Waiting Room
+  default_description: A spot for a boat is here. Out in the distance you see what appear to be the shapes of warships surrounding the island.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Pool
+  background: /dr3/pool
+  reachable_areas: RP Hub, South Dock
+  scream_range: South Dock
+  default_description: An outside pool. It has been cleaned somewhat recently.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Waiting Room
+  background: /dr3/waiting room
+  reachable_areas: RP Hub, South Dock, Food Storage, Living Quarters South
+  scream_range: South Dock, Food Storage, Living Quarters South
+  default_description: A large mural of Junko Enoshima has been painted onto the wall.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Living Quarters South
+  background: /dr3/living quarters
+  reachable_areas: RP Hub, Waiting Room, Laundry
+  scream_range: Waiting Room, Laundry
+  default_description: A large room with 7 beds are all neatly laying near one another. Noticably every step you take makes a loud noise, it'd be impossible to walk into here with no one noticing.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Laundry
+  background: /dr3/laundry
+  reachable_areas: RP Hub, Living Quarters South
+  scream_range: Living Quarters South
+  default_description: A messy room with cleaning supplies thrown about.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Gym
+  background: /dr3/gym
+  reachable_areas: RP Hub, Living Quarters South, Lockers
+  scream_range: Living Quarters South, Lockers
+  default_description: A basic gym with equipment.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Lockers
+  background: /dr3/lockers
+  reachable_areas: RP Hub, Gym, Shower
+  scream_range: Gym, Shower
+  default_description: A series of lockers are placed in the room. Filled with towels and other toiletries.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Shower
+  background: /dr3/shower
+  reachable_areas: RP Hub, Lockers
+  scream_range: Lockers
+  default_description: Communal showers. For some reason there is only one of these in the building, that's not to code.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Break Room
+  background: /dr3/break room
+  reachable_areas: RP Hub, Living Quarters South, Eastern Hallway
+  scream_range: Living Quarters South, Eastern Hallway
+  default_description: A room with a trash can but nothing of interest.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Eastern Hallway
+  background: /dr3/hallway 1
+  reachable_areas: RP Hub, Break Room, Medical, Trash Room, Meeting Room
+  scream_range: Break Room, Medical, Trash Room, Meeting Room
+  default_description: A hallway.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Medical
+  background: /dr3/medical
+  reachable_areas: RP Hub, Eastern Hallway
+  scream_range: Eastern Hallway
+  default_description: Typical medical room. Noticably there is not much actual medicine within the room.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Trash Room
+  background: /dr3/trash room
+  reachable_areas: RP Hub, Eastern Hallway
+  scream_range: Eastern Hallway
+  default_description: Unlike what might have been expected. It is literally a room with trash in it.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Food Storage
+  background: /dr3/food storage
+  reachable_areas: RP Hub, Waiting Room, Bar
+  scream_range: Waiting Room, Bar
+  default_description: On the shelves lay multiple M.R.E.s for food. Alongside canned goods. It is easily stocked for a year or two.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Bar
+  background: /dr3/bar
+  reachable_areas: RP Hub, Food Storage, Western Hallway
+  scream_range: Food Storage, Western Hallway
+  default_description: The bar is stocked with alcohol. The room itself has seen better days though.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Western Hallway
+  background: /dr3/hallway 2
+  reachable_areas: RP Hub, Bar, Shooting Range, Rest Room, Tool Room, Living Quarters North
+  scream_range: Food Storage, Bar, Shooting Range, Rest Room, Tool Room, Living Quarters North
+  default_description: A hallway.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Shooting Range
+  background: /dr3/shooting range
+  reachable_areas: RP Hub, Western Hallway
+  scream_range: Western Hallway
+  default_description: A place for shooting targets. Likely used for training reasons. There are a set of the same rifles.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: HR Office
+  background: /dr3/hr office
+  reachable_areas: RP Hub, Central Hallway
+  scream_range: Central Hallway
+  default_description: A destroyed office, any reports or potential usage of the room are missing.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Rest Room
+  background: /dr3/rest room
+  reachable_areas: RP Hub, Western Hallway
+  scream_range: Western Hallway
+  default_description: Just like the showers on the other side of the building there is only one. Someone is getting sued
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Living Quarters North
+  background: /dr3/living quarters
+  reachable_areas: RP Hub, Western Hallway, Laboratory, Interrogation Room, Simulation Room
+  scream_range: Western Hallway, Laboratory, Interrogation Room, Simulation Room
+  default_description: A large room with 7 beds are all neatly laying near one another. Noticably every step you take makes a loud noise, it'd be impossible to walk into here with no one noticing.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Interrogation Room
+  background: /dr3/interrogation
+  reachable_areas: RP Hub, Living Quarters North, Morgue
+  scream_range: Living Quarters North, Morgue
+  default_description: A simple room with a table and a chair. There are hand cuffs that, has one of the hands cuffed to the table. There is glass on the wall of the door leading to the evidence room that can't be seen through.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Laboratory
+  background: /dr3/laboratory
+  reachable_areas: RP Hub, Living Quarters North, North Hallway
+  scream_range: Living Quarters North, North Hallway
+  default_description: The room has a machine that is used to inspect the composition of anything inserted into it. There is also a cabinet full of a variety of chemicals and a station for mixing chemicals.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: North Hallway
+  background: /dr3/hallway 3
+  reachable_areas: RP Hub, Laboratory, Greenhouse, Library, Salon
+  scream_range: Laboratory, Greenhouse, Library, Salon
+  default_description: A hallway. The ventilation in the room does not seem to be working correctly.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Tool Room
+  background: /dr3/Tool Room
+  reachable_areas: RP Hub, Western Hallway, Theater, North Dock
+  scream_range: Western Hallway, Tool Room, North Dock
+  default_description: Seems to contain tools to repair machinery. A bed is here too. The room looks the same even though it moved locations.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Theater
+  background: /dr3/theater
+  reachable_areas: RP Hub, Tool Room, Salon
+  scream_range: Tool Room, Salon
+  default_description: The room has a projector and a box full of films from the early 2000s and before.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: North Dock
+  background: /dr3/dock
+  reachable_areas: RP Hub, Tool Room, Greenhouse
+  scream_range: Tool Room, Greenhouse
+  default_description: A spot for a boat is here, although that boat is now missing. Out in the distance you still see what appear to be the shapes of warships surrounding the island.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Greenhouse
+  background: /dr3/greenhouse
+  reachable_areas: RP Hub, North Dock, North Hallway
+  scream_range: North Dock, North Hallway
+  default_description: The room is filled with plants. Fertilizer and other items used in taking care of plants are in the room.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Central Hallway
+  background: /dr3/hallway 4
+  reachable_areas: RP Hub, Waiting Room, Film Set, Meeting Room, HR Office
+  scream_range: Waiting Room, Film Set, Meeting Room, HR Office
+  default_description: A hallway.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Film Set
+  background: /dr3/film set
+  reachable_areas: RP Hub, Central Hallway
+  scream_range: Central Hallway
+  default_description: It's the same room as the Monokuma Theater. This isn't how the room looked when you first came here.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Library
+  background: /dr3/library
+  reachable_areas: RP Hub, North Hallway
+  scream_range: North Hallway
+  default_description: A room containing a large number of records about the Future Foundation and Japan.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Meeting Room
+  background: /dr3/meeting room 14
+  reachable_areas: RP Hub, Central Hallway, Eastern Hallway, Simulation Room
+  scream_range: Central Hallway, Eastern Hallway, Simulation Room
+  default_description: An incredibly basic room with 15 chairs around a single table and a television on the wall.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Simulation Room
+  background: /dr3/hallway sim
+  reachable_areas: RP Hub, Living Quarters North
+  scream_range: Living Quarters North
+  default_description: The room is  hard to look at due to how bright everything is but it is clearly a simulated room. In reality the only things touchable are the walls and a computer on one of the walls. There are some parts of the simulated area you are fully able to hide parts of your body inside of. The computer seems to be able to alter the location to set appearances. The starter area seems to just be a regular hallway.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Morgue
+  background: /dr3/morgue
+  reachable_areas: RP Hub, Interrogation Room
+  scream_range: Interrogation Room
+  default_description: The room has eight lockers, aswell as tools for surgery. The lockers aren't locked.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
+- area: Salon
+  background: /dr3/salon
+  reachable_areas: RP Hub, North Hallway, Theater
+  scream_range: North Hallway, Theater
+  default_description: The room is rather clean, featuring a lot of items for hair and body maintence. It also smells nice, like lavender.
+  rp_getareas_allowed: false
+  locking_allowed: true
+  lobby_area: false
+  private_area: false
+  afk_delay: 0
+  afk_sentto: 0
+  bglock: false
+  bullet: true
+  cbg_allowed: true
+  change_reachability_allowed: true
+  gm_iclock_allowed: true
+  iniswap_allowed: true
+  global_allowed: true
+  has_lights: true
+  visible_areas: <REACHABLE_AREAS>
+  restricted_chars: ''
+  rollp_allowed: true
+  rp_getarea_allowed: true
+  song_switch_allowed: true
